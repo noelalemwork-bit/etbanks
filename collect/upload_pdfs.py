@@ -38,12 +38,8 @@ IMG = dict(lossy=True, lossless=True, bitonal=True, color=True, gray=True)
 TIERS = [(150, None), (110, 220), (90, 170), (72, 150), (60, 130), (50, 110)]
 
 
-def load_env():
-    p = ROOT.parent / ".env"
-    for line in p.read_text(encoding="utf-8").splitlines():
-        if "=" in line and not line.lstrip().startswith("#"):
-            k, v = line.split("=", 1)
-            os.environ.setdefault(k.strip(), v.strip())
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # -I leaves the script's folder off sys.path
+from envfile import load_env  # noqa: E402  (repo .env, then the folder above)
 
 
 def key_pages(rid: str) -> set[int]:

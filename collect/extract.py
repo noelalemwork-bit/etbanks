@@ -43,13 +43,8 @@ PAGES = ROOT / "data" / "pages"
 SELECTION = ROOT / "data" / "selection.json"
 
 
-def load_env():
-    env = Path(os.environ.get("USERPROFILE", "~")) / "Desktop" / "Noel" / ".env"
-    if env.exists():
-        for line in env.read_text(encoding="utf-8").splitlines():
-            if "=" in line and not line.lstrip().startswith("#"):
-                k, v = line.split("=", 1)
-                os.environ.setdefault(k.strip(), v.strip())
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # -I leaves the script's folder off sys.path
+from envfile import load_env  # noqa: E402  (repo .env, then the folder above)
 
 
 # ---------------------------------------------------------------- page text

@@ -29,6 +29,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -44,16 +45,12 @@ WEB = ROOT / "web"
 # account's 100k writes/day were shared with another site). Pushes use the
 # wrangler OAuth login for this account. CLOUDFLARE_API_TOKEN in ../.env belongs to
 # the OLD account (another project) and is deliberately NOT passed to wrangler.
-ACCOUNT_ID = "64a0466c54e4311283755fafa15c7168"
+# The account is the one named in web/wrangler.jsonc (one place to change it).
+_m = re.search(r'"account_id"\s*:\s*"([0-9a-f]{32})"', (WEB / "wrangler.jsonc").read_text(encoding="utf-8"))
+ACCOUNT_ID = os.environ.get("CLOUDFLARE_ACCOUNT_ID") or (_m.group(1) if _m else None)
 
 
-def load_env():
-    p = ROOT.parent / ".env"
-    if p.exists():
-        for line in p.read_text(encoding="utf-8").splitlines():
-            if "=" in line and not line.lstrip().startswith("#"):
-                k, v = line.split("=", 1)
-                os.environ.setdefault(k.strip(), v.strip())
+from envfile import load_env  # noqa: E402  (repo .env, then the folder above)
 
 
 def digest(p: Path) -> str:
@@ -67,7 +64,7 @@ def run_sql_file(sql: str, target: str) -> tuple[bool, str]:
     try:
         env = dict(os.environ)
         env.pop("CLOUDFLARE_API_TOKEN", None)  # old account's token; use the OAuth login
-        if target == "--remote":
+        if target == "--remote" and ACCOUNT_ID:
             env["CLOUDFLARE_ACCOUNT_ID"] = ACCOUNT_ID
         r = subprocess.run(["npx", "wrangler", "d1", "execute", "etbanks", target, f"--file={path}", "-y"],
                            cwd=WEB, capture_output=True, text=True, encoding="utf-8", errors="replace",

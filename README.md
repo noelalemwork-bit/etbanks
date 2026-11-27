@@ -43,6 +43,8 @@ Two halves that meet only in D1 and the PDF host:
 
 ```
 collect/                 the pipeline (Python 3.11)
+  requirements*.txt        Python dependencies (pipeline; OCR in its own venv)
+  envfile.py               loads keys from .env (see .env.example)
   seeds.json, banks.json   where each bank publishes its reports; bank metadata
   fetch_reports.py         crawl + download + date the PDFs          -> data/pdfs, data/manifest.json
   ocr.py                   picture pages: Windows OCR ranks, RapidOCR reads (own venv)
@@ -183,22 +185,128 @@ system, and the parts this system does need are outside its reach.
    for the browser charts. Laravel would add PHP as a third language without
    removing either of the other two.
 
-## Running it
+## Setup
 
-Collection (Python 3.11; keys in `../.env`: `GEMINI_API_KEY`, `NVIDIA_API_KEY`,
-`CLOUDINARY_*`):
+Everything below runs on Windows, macOS or Linux unless marked otherwise, and
+every account involved is a free tier.
+
+### Prerequisites
+
+| Tool / account | Needed for | Notes |
+|---|---|---|
+| Node.js 22 + npm | the web app, wrangler | `wrangler` is a dev dependency: use `npx wrangler …` inside `web/` |
+| Python 3.11 | the pipeline, the data package | `pip install -r collect/requirements.txt` |
+| Cloudflare account | hosting: Workers + D1 | log in once with `npx wrangler login` |
+| Cloudinary account | report PDFs | cloud name, API key, API secret |
+| At least one LLM key | the chat analyst | NVIDIA NIM (default), Groq, Gemini, Cerebras, OpenRouter or Mistral |
+| Windows + a DirectML GPU | OCR of scanned reports only | `collect/requirements-ocr.txt`, own venv (see section 5) |
+
+### 1. Get the code and the data
 
 ```bash
-python -I collect/fetch_reports.py            # download + date the PDFs
-collect/.venv-ocr/Scripts/python -I collect/ocr.py   # picture pages (Windows)
-python -I collect/extract.py                  # pass A
-python -I collect/extract_detail.py           # passes B + C
-python -I collect/logos.py                    # logos, light + dark variants
-python -I collect/build_db.py                 # -> web/db/etbanks.sql + parts/, data/qa.json
-python -I collect/upload_pdfs.py              # report PDFs -> Cloudinary
-python -I collect/push_d1.py --remote --build # changed parts only -> remote D1
-bash collect/run_publish.sh                   # or loop the last two every 15 min until done
+git clone https://github.com/noelalemwork-bit/etbanks.git
+cd etbanks/web && npm install
 ```
+
+The database is not in git. Take it from one of:
+
+- **the database dump** (`etbanks-db-YYYYMMDD.zip`): copy its `etbanks.sql` to
+  `web/db/etbanks.sql`. It also holds `etbanks.sqlite`, the same data as a plain
+  SQLite file for any SQLite tool (DB Browser for SQLite, `sqlite3`, Python);
+- **the data package** (see "Data package" below): `db/etbanks.sql`, plus the
+  PDFs and extraction files;
+- **the pipeline**: run it yourself (section 5); `build_db.py` writes it.
+
+### 2. Keys
+
+The web app reads `web/.dev.vars` locally and Worker secrets when deployed:
+
+```bash
+cd web
+cp .dev.vars.example .dev.vars
+```
+
+| Variable | Required | What for |
+|---|---|---|
+| `NVIDIA_API_KEY` | at least one LLM key | default chat model (Nemotron 3.5 Super); free key at build.nvidia.com |
+| `GROQ_API_KEY`, `GEMINI_API_KEY`, `CEREBRAS_API_KEY`, `OPENROUTER_API_KEY`, `MISTRAL_API_KEY` | optional | each one adds its models to the picker |
+| `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` | for hosted PDFs | the `/reports/<id>.pdf` route signs Cloudinary downloads; without them it proxies the bank's own copy |
+
+The pipeline reads `.env` in the repository root (or the folder above it);
+`.env.example` lists its variables (`GEMINI_API_KEY` / `NVIDIA_API_KEY` for
+extraction, `CLOUDINARY_*` for uploads). Both files are git-ignored.
+
+### 3. Run locally
+
+```bash
+cd web
+npm run db:local     # loads db/etbanks.sql into a local D1 (web/.wrangler/state)
+npm run dev          # http://localhost:3000
+```
+
+`next dev` gets the same bindings as the deployed Worker (D1, vars, and the
+secrets in `.dev.vars`) through `initOpenNextCloudflareForDev()` in
+`next.config.ts`; local work needs no Cloudflare login. The rate-limit binding
+is absent locally, so chat is not throttled there.
+
+Checks: `npx tsc --noEmit`; `npm run lint`; `npm run eval` (asks the analyst a
+fixed set of questions on the running dev server and checks every figure in the
+answers against the query results); `npm run examples` (re-records the Help
+dialog's example conversations, same checks).
+
+### 4. Deploy to Cloudflare
+
+All commands from `web/`.
+
+1. **Log in**: `npx wrangler login` (opens a browser), then `npx wrangler whoami`
+   shows your account id.
+2. **Point the config at your account**: in `wrangler.jsonc` set `account_id`
+   (or delete that line to use the logged-in account) and
+   `vars.CLOUDINARY_CLOUD_NAME`. `name` ("etbanks") becomes the URL:
+   `https://etbanks.<your-subdomain>.workers.dev`.
+3. **Create the database**: `npx wrangler d1 create etbanks`, then copy the
+   printed `database_id` into `d1_databases[0].database_id`.
+4. **Load the data**: `npm run db:remote` (runs `db/etbanks.sql` against the
+   remote database). It writes about 82k rows, inside the free plan's 100k rows
+   per day, so run it at most once per UTC day. Later updates go through
+   `collect/push_d1.py`, which sends only what changed.
+5. **Secrets**: `npx wrangler secret put NVIDIA_API_KEY`, and the same for any
+   other provider key and `CLOUDINARY_API_KEY` / `CLOUDINARY_API_SECRET`; or all
+   at once with `npx wrangler secret bulk secrets.json` (delete that file after).
+6. **Build and deploy**: `npm run deploy` (`opennextjs-cloudflare build` then
+   `deploy`). Re-run it after every code change.
+7. **Watch it**: `npx wrangler tail` streams the Worker's logs; observability is
+   enabled in `wrangler.jsonc`, so they also appear in the Cloudflare dashboard.
+
+After changing bindings in `wrangler.jsonc`, run `npm run cf-typegen` to
+regenerate `cloudflare-env.d.ts`. The `ratelimits` binding caps chat at 12
+questions per minute per IP, so a public link can't drain the free LLM quotas;
+its `namespace_id` is any number unique within your account.
+
+### 5. Run the pipeline (new or updated reports)
+
+```bash
+pip install -r collect/requirements.txt
+cp .env.example .env                           # then fill in the keys
+python -I collect/fetch_reports.py             # download + date the PDFs (sources: collect/seeds.json)
+collect/.venv-ocr/Scripts/python -I collect/ocr.py   # scanned pages (Windows, see below)
+python -I collect/extract.py                   # pass A
+python -I collect/extract_detail.py            # passes B + C
+python -I collect/logos.py                     # logos, light + dark variants
+python -I collect/build_db.py                  # -> web/db/etbanks.sql + parts/, data/qa.json
+python -I collect/upload_pdfs.py               # report PDFs -> Cloudinary
+python -I collect/push_d1.py --remote --build  # changed report parts only -> remote D1
+bash collect/run_publish.sh                    # or loop the last two every 15 min until done
+```
+
+Each step skips work it has already done (by file hash), so re-running is cheap.
+To add a bank, add it to `collect/banks.json` and its report page to
+`collect/seeds.json`.
+
+**OCR venv** (Windows only; not needed when reports have a text layer):
+`python -m venv collect/.venv-ocr`, then
+`collect/.venv-ocr/Scripts/pip install -r collect/requirements-ocr.txt`. It is
+separate because `onnxruntime-directml` must not replace a global `onnxruntime`.
 
 **Report PDFs** live on Cloudinary. The free plan caps a file at 10 MB, so
 larger reports are re-saved with their images downsampled: pages a citation
@@ -208,28 +316,24 @@ delivery, so `/reports/<id>.pdf` fetches through Cloudinary's signed download
 API (the secret stays in the Worker) and serves the file inline with range
 support. Reports not uploaded yet proxy the bank's own copy.
 
-**D1 writes**: the free tier allows 100k rows written per UTC day per account.
-`push_d1.py` sends only report parts whose hash changed and keeps a per-day
-ledger; a push that would cross `--budget` exits 3 and is retried after
-midnight UTC. A full load is ~82k rows: at most one a day.
+**D1 writes**: `push_d1.py` sends only report parts whose hash changed and keeps
+a per-day ledger (`data/d1-ledger.json`); a push that would cross `--budget`
+(default 75k) exits 3 and is retried after midnight UTC. It uses your wrangler
+login and the `account_id` in `web/wrangler.jsonc`; a `CLOUDFLARE_API_TOKEN` in
+the environment is deliberately ignored.
 
-Web (Node 22):
+### Troubleshooting
 
-```bash
-cd web
-cp .dev.vars.example .dev.vars   # provider keys (at least one) + CLOUDINARY_API_KEY/SECRET
-npm install
-python -I ../collect/push_d1.py --local --build   # or: npm run db:local with the data package's db/etbanks.sql
-npm run dev
-npm run eval                     # chat eval: grounding, citations, artifacts
-npm run examples                 # re-record the Help dialog's example conversations
-```
-
-Deploy: create the D1 database, put its id in `web/wrangler.jsonc` (and your
-account id, or remove `account_id`), set the provider keys and
-`CLOUDINARY_API_KEY` / `CLOUDINARY_API_SECRET` as Worker secrets
-(`npx wrangler secret bulk <json>`), load the data, then
-`npx opennextjs-cloudflare build && npx opennextjs-cloudflare deploy`.
+| Symptom | Cause / fix |
+|---|---|
+| Chat says "… is not configured" | no key for that provider in `.dev.vars` / the Worker secrets |
+| "rate-limiting this key" / HTTP 429 | the provider's free quota; retry on another model with the button under the error |
+| Mistral answers 402 | Mistral has no free tier any more; leave its key out |
+| A citation opens the bank's site instead of the PDF | the report isn't on Cloudinary yet, or the Worker lacks the Cloudinary secrets |
+| `push_d1.py` exits 3 | today's D1 write budget would be crossed; it retries after 00:00 UTC |
+| Works locally, HTTP 500 in production on a long `IN (…)` list | D1 allows 100 bound parameters per statement; bind one JSON array and use `json_each(?)` |
+| `wrangler` deploys to the wrong account | check `account_id` in `wrangler.jsonc` against `npx wrangler whoami` |
+| Empty dashboard locally | the local D1 is empty: `npm run db:local` |
 
 ## Data package
 

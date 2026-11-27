@@ -1,0 +1,6 @@
+# Pipeline (Python 3.11). Versions as last run.
+requests>=2.32
+urllib3>=2.5
+beautifulsoup4>=4.12      # fetch_reports.py: crawling bank pages
+PyMuPDF>=1.27             # PDF text, page rendering, PDF shrinking (import fitz / pymupdf)
+pillow>=11                # logos.py
