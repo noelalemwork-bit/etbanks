@@ -1,0 +1,28 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "etbanks",
+  // its own account (own free-tier D1/Workers budgets); see collect/push_d1.py
+  "account_id": "64a0466c54e4311283755fafa15c7168",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "etbanks",
+      "database_id": "738fa20a-9166-472b-b13f-4d49b16c9bc7"
+    }
+  ],
+  // The demo URL is public: cap the LLM-backed chat per client IP so a stranger
+  // can't drain the free provider quotas. 12 questions/minute is plenty for a person.
+  "ratelimits": [
+    { "name": "CHAT_LIMIT", "namespace_id": "1001", "simple": { "limit": 12, "period": 60 } }
+  ],
+  "vars": {
+    // Report PDFs live on Cloudinary (R2 is not enabled on this account).
+    // /reports/<file> proxies the signed Cloudinary copy, else the bank's own URL.
+    "CLOUDINARY_CLOUD_NAME": "fqnyupfh"
+  },
+  "observability": { "enabled": true }
+}

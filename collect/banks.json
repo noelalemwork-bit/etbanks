@@ -1,0 +1,317 @@
+{
+ "cbe": {
+  "name": "Commercial Bank of Ethiopia",
+  "short_name": "CBE",
+  "ownership": "state",
+  "logo": "/logos/cbe.png",
+  "logo_aspect": 5.539,
+  "logo_how": "alpha",
+  "brand_color": "#892890",
+  "logo_dark": "/logos/cbe-dark.png"
+ },
+ "awash": {
+  "name": "Awash Bank",
+  "short_name": "Awash",
+  "ownership": "private",
+  "logo": "/logos/awash.png",
+  "logo_aspect": 4.586,
+  "logo_how": "svg",
+  "brand_color": "#F7923A",
+  "logo_dark": "/logos/awash-dark.png"
+ },
+ "dashen": {
+  "name": "Dashen Bank",
+  "short_name": "Dashen",
+  "ownership": "private",
+  "logo": "/logos/dashen.png",
+  "logo_aspect": 1.008,
+  "logo_how": "alpha",
+  "brand_color": "#283070",
+  "logo_dark": "/logos/dashen-dark.png"
+ },
+ "abyssinia": {
+  "name": "Bank of Abyssinia",
+  "short_name": "Abyssinia",
+  "ownership": "private",
+  "logo": "/logos/abyssinia.png",
+  "logo_aspect": 4.07,
+  "logo_how": "alpha",
+  "brand_color": "#F0A810",
+  "logo_dark": "/logos/abyssinia-dark.png"
+ },
+ "wegagen": {
+  "name": "Wegagen Bank",
+  "short_name": "Wegagen",
+  "ownership": "private",
+  "logo": "/logos/wegagen.png",
+  "logo_aspect": 5.633,
+  "logo_how": "svg",
+  "brand_color": "#FF9015",
+  "logo_dark": "/logos/wegagen-dark.png"
+ },
+ "hibret": {
+  "name": "Hibret Bank",
+  "short_name": "Hibret",
+  "ownership": "private",
+  "logo": "/logos/hibret.png",
+  "logo_aspect": 3.414,
+  "logo_how": "svg",
+  "brand_color": "#4A176D",
+  "logo_dark": "/logos/hibret-dark.png"
+ },
+ "nib": {
+  "name": "Nib International Bank",
+  "short_name": "Nib",
+  "ownership": "private",
+  "logo": "/logos/nib.png",
+  "logo_aspect": 4.266,
+  "logo_how": "alpha",
+  "brand_color": "#884818",
+  "logo_dark": "/logos/nib-dark.png"
+ },
+ "coop": {
+  "name": "Cooperative Bank of Oromia",
+  "short_name": "Coopbank",
+  "ownership": "private",
+  "logo": "/logos/coop.png",
+  "logo_aspect": 2.508,
+  "logo_how": "svg",
+  "brand_color": "#00AEEF",
+  "logo_dark": "/logos/coop-dark.png"
+ },
+ "anbesa": {
+  "name": "Anbesa Bank (formerly Lion International Bank)",
+  "short_name": "Lion",
+  "ownership": "private",
+  "logo": "/logos/anbesa.png",
+  "logo_aspect": 3.961,
+  "logo_how": "alpha",
+  "brand_color": "#F0C868",
+  "logo_dark": "/logos/anbesa-dark.png"
+ },
+ "oromia": {
+  "name": "Oromia Bank",
+  "short_name": "Oromia",
+  "ownership": "private",
+  "logo": "/logos/oromia.png",
+  "logo_aspect": 3.664,
+  "logo_how": "alpha",
+  "brand_color": "#90C838",
+  "logo_dark": "/logos/oromia-dark.png"
+ },
+ "zemen": {
+  "name": "Zemen Bank",
+  "short_name": "Zemen",
+  "ownership": "private",
+  "logo": "/logos/zemen.png",
+  "logo_aspect": 2.758,
+  "logo_how": "svg",
+  "brand_color": null,
+  "logo_dark": "/logos/zemen-dark.png"
+ },
+ "bunna": {
+  "name": "Bunna Bank",
+  "short_name": "Bunna",
+  "ownership": "private",
+  "logo": "/logos/bunna.png",
+  "logo_aspect": 2.883,
+  "logo_how": "alpha",
+  "brand_color": "#501018",
+  "logo_dark": "/logos/bunna-dark.png"
+ },
+ "berhan": {
+  "name": "Berhan Bank",
+  "short_name": "Berhan",
+  "ownership": "private",
+  "logo": "/logos/berhan.png",
+  "logo_aspect": 2.398,
+  "logo_how": "alpha",
+  "brand_color": "#0038A0",
+  "logo_dark": "/logos/berhan-dark.png"
+ },
+ "abay": {
+  "name": "Abay Bank",
+  "short_name": "Abay",
+  "ownership": "private",
+  "logo": "/logos/abay.png",
+  "logo_aspect": 1.273,
+  "logo_how": "svg",
+  "brand_color": "#4AA8AD",
+  "logo_dark": "/logos/abay-dark.png"
+ },
+ "addis": {
+  "name": "Addis International Bank",
+  "short_name": "Addis",
+  "ownership": "private"
+ },
+ "global": {
+  "name": "Global Bank Ethiopia",
+  "short_name": "Global",
+  "ownership": "private",
+  "logo": "/logos/global.png",
+  "logo_aspect": 2.07,
+  "logo_how": "svg",
+  "brand_color": "#ECAB22",
+  "logo_dark": "/logos/global-dark.png"
+ },
+ "enat": {
+  "name": "Enat Bank",
+  "short_name": "Enat",
+  "ownership": "private",
+  "logo": "/logos/enat.png",
+  "logo_aspect": 0.953,
+  "logo_how": "alpha",
+  "brand_color": "#004088",
+  "logo_dark": "/logos/enat-dark.png"
+ },
+ "tsehay": {
+  "name": "Tsehay Bank",
+  "short_name": "Tsehay",
+  "ownership": "private",
+  "logo": "/logos/tsehay.png",
+  "logo_aspect": 3.312,
+  "logo_how": "alpha",
+  "brand_color": "#F8C808",
+  "logo_dark": "/logos/tsehay-dark.png"
+ },
+ "amhara": {
+  "name": "Amhara Bank",
+  "short_name": "Amhara",
+  "ownership": "private",
+  "logo": "/logos/amhara.png",
+  "logo_aspect": 2.156,
+  "logo_how": "alpha",
+  "brand_color": "#0058A8",
+  "logo_dark": "/logos/amhara-dark.png"
+ },
+ "siinqee": {
+  "name": "Siinqee Bank",
+  "short_name": "Siinqee",
+  "ownership": "private",
+  "logo": "/logos/siinqee.png",
+  "logo_aspect": 3.156,
+  "logo_how": "alpha",
+  "brand_color": "#689048",
+  "logo_dark": "/logos/siinqee-dark.png"
+ },
+ "gohbetoch": {
+  "name": "Goh Betoch Bank",
+  "short_name": "Goh Betoch",
+  "ownership": "private",
+  "logo": "/logos/gohbetoch.png",
+  "logo_aspect": 3.461,
+  "logo_how": "alpha",
+  "brand_color": "#303090",
+  "logo_dark": "/logos/gohbetoch-dark.png"
+ },
+ "ahadu": {
+  "name": "Ahadu Bank",
+  "short_name": "Ahadu",
+  "ownership": "private",
+  "logo": "/logos/ahadu.png",
+  "logo_aspect": 4.062,
+  "logo_how": "svg",
+  "brand_color": "#A90533",
+  "logo_dark": "/logos/ahadu-dark.png"
+ },
+ "hijra": {
+  "name": "Hijra Bank",
+  "short_name": "Hijra",
+  "ownership": "private",
+  "logo": "/logos/hijra.png",
+  "logo_aspect": 2.727,
+  "logo_how": "alpha",
+  "brand_color": "#0070F8",
+  "logo_dark": "/logos/hijra-dark.png"
+ },
+ "zamzam": {
+  "name": "ZamZam Bank",
+  "short_name": "ZamZam",
+  "ownership": "private",
+  "logo": "/logos/zamzam.png",
+  "logo_aspect": 4.672,
+  "logo_how": "alpha",
+  "brand_color": "#007878",
+  "logo_dark": "/logos/zamzam-dark.png"
+ },
+ "gadaa": {
+  "name": "Gadaa Bank",
+  "short_name": "Gadaa",
+  "ownership": "private",
+  "logo": "/logos/gadaa.png",
+  "logo_aspect": 1.0,
+  "logo_how": "bg-removed",
+  "brand_color": "#D01820",
+  "logo_dark": "/logos/gadaa-dark.png"
+ },
+ "shabelle": {
+  "name": "Shabelle Bank",
+  "short_name": "Shabelle",
+  "ownership": "private",
+  "logo": "/logos/shabelle.png",
+  "logo_aspect": 3.875,
+  "logo_how": "alpha",
+  "brand_color": "#1870B0",
+  "logo_dark": "/logos/shabelle-dark.png"
+ },
+ "tsedey": {
+  "name": "Tsedey Bank",
+  "short_name": "Tsedey",
+  "ownership": "private",
+  "logo": "/logos/tsedey.png",
+  "logo_aspect": 2.938,
+  "logo_how": "alpha",
+  "brand_color": "#08B0B0",
+  "logo_dark": "/logos/tsedey-dark.png"
+ },
+ "sidama": {
+  "name": "Sidama Bank",
+  "short_name": "Sidama",
+  "ownership": "private",
+  "logo": "/logos/sidama.png",
+  "logo_aspect": 3.469,
+  "logo_how": "alpha",
+  "brand_color": "#209028",
+  "logo_dark": "/logos/sidama-dark.png"
+ },
+ "rammis": {
+  "name": "Rammis Bank",
+  "short_name": "Rammis",
+  "ownership": "private",
+  "logo": "/logos/rammis.png",
+  "logo_aspect": 3.383,
+  "logo_how": "alpha",
+  "brand_color": "#184080",
+  "logo_dark": "/logos/rammis-dark.png"
+ },
+ "omo": {
+  "name": "Omo Bank",
+  "short_name": "Omo",
+  "ownership": "private",
+  "logo": "/logos/omo.png",
+  "logo_aspect": 1.039,
+  "logo_how": "alpha",
+  "brand_color": "#00A8E8",
+  "logo_dark": "/logos/omo-dark.png"
+ },
+ "siket": {
+  "name": "Siket Bank",
+  "short_name": "Siket",
+  "ownership": "private",
+  "logo": "/logos/siket.png",
+  "logo_aspect": 1.828,
+  "logo_how": "alpha",
+  "brand_color": "#A8C838",
+  "logo_dark": "/logos/siket-dark.png"
+ },
+ "dbe": {
+  "name": "Development Bank of Ethiopia",
+  "short_name": "DBE",
+  "ownership": "state",
+  "logo": "/logos/dbe.png",
+  "logo_aspect": 5.164,
+  "logo_how": "alpha",
+  "brand_color": "#C89830",
+  "logo_dark": "/logos/dbe-dark.png"
+ }
+}

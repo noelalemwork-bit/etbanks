@@ -1,0 +1,44 @@
+# ---- secrets: never in git -------------------------------------------------
+.env
+.env.*
+!.env.example
+**/.dev.vars
+**/.dev.vars.*
+!**/.dev.vars.example
+*.pem
+
+# ---- pipeline working data --------------------------------------------------
+# ~3 GB: downloaded PDFs, page text, OCR cache, extraction JSON, QA report,
+# D1 push ledgers and logs. Shipped as the data package (collect/package.py),
+# not through git.
+/data/
+
+# ---- generated database ------------------------------------------------------
+# collect/build_db.py writes these from data/; the data package carries them.
+# web/db/schema.sql is source and IS committed.
+/web/db/etbanks.sql
+/web/db/parts/
+# made-up figures for UI review only; must never be published or loaded remotely
+/web/db/demo-dummy.sql
+
+# ---- packaging output --------------------------------------------------------
+/dist/
+
+# ---- python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+venv/
+.pytest_cache/
+
+# ---- tooling / OS ------------------------------------------------------------
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# written by `next dev` for AI coding agents; regenerated on every run
+/web/AGENTS.md

@@ -1,0 +1,2541 @@
+{
+  "generated": "2026-11-25",
+  "fiscal_year_convention": "Ethiopian FY ends 30 June (Sene 30); '2023/24' = FY ending June 2024",
+  "banks": [
+    {
+      "id": "cbe",
+      "name": "Commercial Bank of Ethiopia",
+      "homepage": "https://combanketh.et/",
+      "report_pages": [
+        "https://combanketh.et/cbe-resources/publications/annual-report"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://combanketh.et/uploads/CBE_Annual_Report_2020_21_413ea65071.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 2608281,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://combanketh.et/uploads/CBE_Annual_Report_2021_22_9386dcb92f.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 2181679,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://combanketh.et/uploads/CBE_Annual_Report_2022_23_4f16e42b22.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 2022619,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://combanketh.et/uploads/CBE_ANNUAL_REPORT_2023_24_e30fd53ce9.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 29873953,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://combanketh.et/uploads/CBE_Audited_Financial_Report_2024_25_ccebacf222.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 4549145,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://combanketh.et/images/logo and name transparent-ሆሪዞነታለ.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        6189,
+        3605
+      ],
+      "brand_color": "#892890",
+      "notes": "Next.js site; the report page is rendered client-side. The list comes from a Strapi API: GET https://combanketh.et/api/publications?populate=*&pagination[pageSize]=200 with the public 'Authorization: Bearer ...' token that is embedded in the site's JS bundle (filter category=AnnualReport). Files are served from https://combanketh.et/uploads/. No 2024/25 narrative annual report published yet; only the audited financial report. No SVG logo found; PNG is a large horizontal logo with Amharic file name."
+    },
+    {
+      "id": "awash",
+      "name": "Awash Bank",
+      "homepage": "https://awashbank.com/",
+      "report_pages": [
+        "https://awashbank.com/share-holder-annual-reports/",
+        "https://awashbank.com/share-holder-annual-reports-2/",
+        "https://awashbank.com/share-holder-annual-reports-3/",
+        "https://awashbank.com/ab-30th-annual-report-2024-25/",
+        "https://awashbank.com/ab-31th-annual-report-2025-26-2/",
+        "https://awashbank.com/financial-statements-for-the-year-ended-june-30-2026/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://awashbank.com/wp-content/uploads/2023/11/AB-28th-Annual-Report-2022-23_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 8093271,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://awashbank.com/wp-content/uploads/2026/04/Annual-Report-2022-23_compressed.pdf",
+              "verified": true,
+              "bytes": 8093271
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://awashbank.com/wp-content/uploads/2024/11/Annual-Report-2023-24_compressed-1.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 10542652,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://awashbank.com/wp-content/uploads/2026/04/Annual-Report-2023-24_compressed.pdf",
+              "verified": true,
+              "bytes": 10542652
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://awashbank.com/wp-content/uploads/2025/12/AB-30th-Annual-Report-202425.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 6396984,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://awashbank.com/wp-content/uploads/2026/04/Annual-Report-2024-25.pdf",
+              "verified": true,
+              "bytes": 6396984
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://awashbank.com/wp-content/uploads/2026/10/Awash-bank-annual-report-2025_26-1.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 19527014,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://esx.et/wp-content/uploads/2026/10/Awash-Bank-Annual-Report-2025-26.pdf",
+              "verified": true,
+              "bytes": 19527014
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://awashbank.com/wp-content/uploads/2026/09/Awash-Bank-Share-Company-Independent-Auditors-Report-and-Financial-Statements-30-June-2026.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 30841676,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://awashbank.com/wp-content/uploads/2022/08/Awash-bank-logo.svg",
+      "logo_format": "svg",
+      "logo_transparent": true,
+      "logo_transparency_check": "svg: vector paths, no full-canvas background rect",
+      "brand_color": "#F7923A",
+      "notes": "WordPress (LiteSpeed). Each report sits on its own post page. No 2021/22 report found on the site. The WP REST media endpoint works."
+    },
+    {
+      "id": "dashen",
+      "name": "Dashen Bank",
+      "homepage": "https://dashenbanksc.com/",
+      "report_pages": [
+        "https://dashenbanksc.com/annual-reports/",
+        "https://dashenbanksc.com/documents/",
+        "https://dashenbanksc.com/disclosure-documents/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://dashenbanksc.com/wp-content/uploads/Dashen%20Annual%20Report%20Final.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 19896737,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://dashenbanksc.com/wp-content/uploads/DASHEN-BANK-2023-Report-4-Website_2-1.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 7399776,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://dashenbanksc.com/wp-content/uploads/20-x-29-compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 4158564,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "label on annual-reports page ('Dashen Bank Annual Report 2023-2024'); the file name has no year"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2025.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 7420550,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "label on annual-reports page"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://dashenbanksc.com/wp-content/uploads/Annual-Report-2026.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 6349786,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "label on annual-reports page"
+        }
+      ],
+      "logo": "https://dashenbanksc.com/wp-content/uploads/Dashen-Bank-Logo-Addis-Ababa-Ethiopia.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 126, 158]",
+      "logo_size": [
+        150,
+        149
+      ],
+      "brand_color": "#283070",
+      "notes": "WordPress. Uploads are flat (/wp-content/uploads/<file>) with no year/month folders. No 2021/22 report is linked. The only header logo is a small 150px PNG."
+    },
+    {
+      "id": "abyssinia",
+      "name": "Bank of Abyssinia",
+      "homepage": "https://www.bankofabyssinia.com/",
+      "report_pages": [
+        "https://www.bankofabyssinia.com/download/annual-report-2023-2024/",
+        "https://www.bankofabyssinia.com/download/boa-annual-report-2024-25/",
+        "https://www.bankofabyssinia.com/download/boa-annual-report-2025-2026/",
+        "https://www.bankofabyssinia.com/download/annual-report-2021-22/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://www.bankofabyssinia.com/wp-content/uploads/2022/12/BoA-Financial-Report-2021-22.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 67823459,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "Titled 'BoA Financial Report 2021/2022' and published on the 'annual-report-2021-22' download page; 68 MB, so probably the full annual report"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://esx.et/wp-content/uploads/2026/07/BoA-Annual-Report-2022_23-1.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 7163985,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror",
+          "note": "Mirror on the Ethiopian Securities Exchange (ESX). The bank's own copy is probably https://www.bankofabyssinia.com/wp-content/uploads/2023/11/final-edited-BOA-report.pdf (year not stated)"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://www.bankofabyssinia.com/wp-content/uploads/2024/11/BOA-2023-24-ANNUAL-REPORT.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 21900920,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://esx.et/wp-content/uploads/2026/07/BOA-2023-24-ANNUAL-REPORT-2.pdf",
+              "verified": true,
+              "bytes": 21900920
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://www.bankofabyssinia.com/wp-content/uploads/2025/10/2024-25-BOA-Annual-report-final-print-ready-2.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 23181090,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://esx.et/wp-content/uploads/2026/07/2024-25-BOA-Annual-report-final-print-ready-2-3.pdf",
+              "verified": true,
+              "bytes": 23181090
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://www.bankofabyssinia.com/wp-content/uploads/2026/10/BOA-Annual-Report-2025-26-Digital-Version-1.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 56615762,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://esx.et/wp-content/uploads/2026/10/Annual-Report-2025-26-BOA.pdf",
+              "verified": true,
+              "bytes": 20181973
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://www.bankofabyssinia.com/wp-content/uploads/2026/09/BoA-Audited-Annual-Report-June-30-2026-FINAL.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 8039409,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://esx.et/wp-content/uploads/2026/10/BOA-Audited-Financial-Statement-June-30-2026.pdf",
+              "verified": true,
+              "bytes": 8039409
+            }
+          ]
+        }
+      ],
+      "logo": "https://www.bankofabyssinia.com/wp-content/uploads/2020/09/Asset-1@4x.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        444,
+        109
+      ],
+      "brand_color": "#F0A810",
+      "notes": "WordPress with a download-manager plugin; each report has a /download/<slug>/ page that links the PDF. Listed on ESX."
+    },
+    {
+      "id": "wegagen",
+      "name": "Wegagen Bank",
+      "homepage": "https://wegagen.com/",
+      "report_pages": [
+        "https://wegagen.com/annualReport",
+        "https://wegagen.com/investor-relations"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://esx.et/wp-content/uploads/2025/03/Wegagen_Bank_Annual_Report_2021-22.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 29764910,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror",
+          "alt_urls": [
+            {
+              "url": "https://cdnm.heyzine.com/flip-book/pdf/f09cd6547fe222938d34eb58ac7e856369493524.pdf",
+              "verified": true,
+              "bytes": null
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://esx.et/wp-content/uploads/2025/03/Wegagen_Bank_Annual_Report_2022-23.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 28726160,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror",
+          "alt_urls": [
+            {
+              "url": "https://cdnm.heyzine.com/flip-book/pdf/e8ddb05180d3fe4ab7c6d44ac8904f35ddded3de.pdf",
+              "verified": true,
+              "bytes": null
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://esx.et/wp-content/uploads/2025/03/Wegagen_Bank_Annual_Report_2023-24.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 18658315,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror",
+          "alt_urls": [
+            {
+              "url": "https://cdnm.heyzine.com/flip-book/pdf/67e5be919458402fa8ce7a50bfdef1fe311a60ab.pdf",
+              "verified": true,
+              "bytes": null
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://esx.et/wp-content/uploads/2025/10/Wegagen_Bank_2024_25_Annual_Report_4c4ff4570b.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 27378895,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror",
+          "alt_urls": [
+            {
+              "url": "https://cdnm.heyzine.com/flip-book/pdf/9e41dbe0c3381762223c90ad6e814a0b89bf1937.pdf",
+              "verified": true,
+              "bytes": null
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://esx.et/wp-content/uploads/2025/10/Wegagen-Bank-S.C-Financial-Statements-2024-2025.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 1963842,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://esx.et/wp-content/uploads/2026/10/Wegagen-Bank-Annual-Report-2025-26.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 24264878,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror",
+          "alt_urls": [
+            {
+              "url": "https://cdnm.heyzine.com/flip-book/pdf/5ae9786f1b46b34a503a55d3791d45b2002c98aa.pdf",
+              "verified": true,
+              "bytes": null
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://esx.et/wp-content/uploads/2026/10/Wegagen-Bank-Audited-Financial-Statement-June-30-2026.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 26869487,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror"
+        }
+      ],
+      "logo": "https://wegagen.com/assets/Logo-860ca6aa.svg",
+      "logo_format": "svg",
+      "logo_transparent": true,
+      "logo_transparency_check": "svg: vector paths, no full-canvas background rect",
+      "brand_color": "#FF9015",
+      "notes": "Vite/React SPA; plain HTML has no links. The annual reports page (/annualReport) embeds heyzine flipbooks whose year-to-flipbook map is hard-coded in /assets/index-*.js. Each flipbook's PDF is at https://cdnm.heyzine.com/flip-book/pdf/<40-hex>.pdf; heyzine serves it whole, without Range support or Content-Length. The site's 2023/24 entry is keyed '2024' in the JS. The ESX mirrors are the primary URLs here because they have stable file names and byte sizes. Investor-relations documents (prospectuses only) come from the Strapi API https://weg.back.strapi.wegagen.com/api/investor-relations?populate=*. The legacy domain wegagenbanksc.com.et is still referenced."
+    },
+    {
+      "id": "hibret",
+      "name": "Hibret Bank",
+      "homepage": "https://hibretbank.com.et/",
+      "report_pages": [
+        "https://www.hibretbank.com.et/media/annual-reports/",
+        "https://www.hibretbank.com.et/financial-statements/",
+        "https://www.hibretbank.com.et/investor-relations/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://hibretbank.com.et/wp-content/uploads/2022/01/Annual-Report-2021.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 40885686,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://drive.usercontent.google.com/download?id=1tSofQ-ap1rnPW5esSNq5Nt7ZKBg8cwez&export=download&confirm=t",
+              "verified": true,
+              "bytes": 40885686
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://drive.usercontent.google.com/download?id=1ogVV6TUEQUGsh5-07E13BPhDSduRA_cF&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 37404214,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "note": "Google Drive file 'Annual-Report-22.pdf', in the 2021-2022 slot of the page"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://drive.usercontent.google.com/download?id=1aracen3bHOoT9Sm5YIpIQdqpzbLCDjCZ&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 17897768,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "note": "Google Drive 'Hibret-Bank-Annual-Report-2022-2023.pdf'"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://drive.usercontent.google.com/download?id=1znkprCBfMNHfCEy5IovS4ZAFc5RyMpC3&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 22961077,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "note": "Google Drive 'Hibret Bank Annual Report 2023_2024.pdf'"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://drive.usercontent.google.com/download?id=1rC4VYHPQsC3suCVVJFf1-ft7rHRA2YEE&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 5243938,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "note": "Google Drive 'Hibret Bank Annual Report 2024_2025.pdf'"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://drive.usercontent.google.com/download?id=1APdv1badjLFkuvTsPdqOqReQVzfpEaUy&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 4748641,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "note": "Google Drive 'Hibret Bank Annual Report 2025_2026_2 Nov 10.pdf'"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://drive.usercontent.google.com/download?id=1-zs2D9UotkAu6XrYnoPMbxFAt9eh1r4N&export=download&confirm=t",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 25232082,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "note": "Google Drive 'Audited Financial Statement for the Financial Year 2025-26.pdf'"
+        }
+      ],
+      "logo": "https://hibretbank.com.et/wp-content/uploads/2021/06/hibret-logo.svg",
+      "logo_format": "svg",
+      "logo_transparent": true,
+      "logo_transparency_check": "svg: vector paths, no full-canvas background rect",
+      "brand_color": "#4A176D",
+      "notes": "Formerly United Bank. Reports from 2020/21 on are Google Drive links (drive.google.com/file/d/<id>/view). The direct download form used here is drive.usercontent.google.com/download?id=<id>&export=download&confirm=t, which supports Range. The Drive view page <title> gives the file name. Older reports are under /wp-content/uploads/2022/0x/."
+    },
+    {
+      "id": "nib",
+      "name": "Nib International Bank",
+      "homepage": "https://www.nibbanksc.com/",
+      "report_pages": [
+        "https://www.nibbanksc.com/annual-report/",
+        "https://www.nibbanksc.com/annual-report-from-2012-to-2022/",
+        "https://www.nibbanksc.com/annual-report-2023-24/",
+        "https://www.nibbanksc.com/nib-annual-report-2024-2025/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://www.nibbanksc.com/wp-content/uploads/2023/05/NIB-Annual-Report-2020-2021.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 3885816,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://www.nibbanksc.com/wp-content/uploads/2022/09/Annual_Report_2020_2021-3.pdf",
+              "verified": true,
+              "bytes": 3885816
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://www.nibbanksc.com/wp-content/uploads/2023/05/NIB-Annual-Report-2021-2022.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 13322038,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://www.nibbanksc.com/wp-content/uploads/2022/12/English_Annual-Report_2021-22_Final_December-2022.pdf",
+              "verified": true,
+              "bytes": 13322038
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://www.nibbanksc.com/wp-content/uploads/2022/12/Amharic_Annual-Report_2021-22-_Final_-December-2022.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 3558543,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "am",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://www.nibbanksc.com/wp-content/uploads/2024/01/NIB-ANNUAL-REPORT-2022-2023.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 14616764,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://www.nibbanksc.com/wp-content/uploads/2024/12/Nib-International-Bank-AR-FY-2023-2024.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 41113612,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://www.nibbanksc.com/wp-content/uploads/2025/10/NIB-ANNUAL-REPORT-2024-2025.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 44066915,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://www.nibbanksc.com/wp-content/uploads/2022/03/LOGO-SETS-AND-STYLE-01.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        409,
+        103
+      ],
+      "brand_color": "#884818",
+      "notes": "WordPress. One post per report. No 2025/26 report found yet."
+    },
+    {
+      "id": "coop",
+      "name": "Cooperative Bank of Oromia",
+      "homepage": "https://coopbankoromia.com.et/",
+      "report_pages": [
+        "https://coopbankoromia.com.et/about/annual-reports/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://coopbankoromia.com.et/wp-content/uploads/2025/01/Cooperative-Bank-of-Oromia-Annual-Report-2020-2021.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 25786140,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://coopbankoromia.com.et/wp-content/uploads/2025/01/Cooperative-Bank-of-Oromia-Annual-Report-2021-2022.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 15798997,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://coopbankoromia.com.et/wp-content/uploads/2025/01/Cooperative-Bank-of-Oromia-Annual-Report-2022-2023.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 8444765,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://coopbankoromia.com.et/wp-content/uploads/2023/12/Cooperative-Bank-of-Oromia-Annual-Report-2022-2023.pdf",
+              "verified": true,
+              "bytes": 8444765
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://coopbankoromia.com.et/wp-content/uploads/2025/02/Cooperative-Bank-of-Oromia-Annual-Report-2023-2024-2_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 17306849,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://coopbankoromia.com.et/wp-content/uploads/2024/12/Cooperative-Bank-of-Oromia-Annual-Report-2023-2024.pdf",
+              "verified": true,
+              "bytes": 42513598
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://coopbankoromia.com.et/wp-content/uploads/2025/11/Annual-2024-2025.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 28622710,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://coopbankoromia.com.et/wp-content/uploads/2020/11/Coopbank-Logo-Ethiopia.svg",
+      "logo_format": "svg",
+      "logo_transparent": true,
+      "logo_transparency_check": "svg: vector paths, no full-canvas background rect",
+      "brand_color": "#00AEEF",
+      "notes": "WordPress. The media library holds many re-uploads with misleading names; some files named 2023-2024 are byte-identical to 2024-2025 uploads. Use the files linked from the annual-reports page (chosen here). No 2025/26 report found yet."
+    },
+    {
+      "id": "anbesa",
+      "name": "Anbesa Bank (formerly Lion International Bank)",
+      "homepage": "https://anbesabank.com/",
+      "report_pages": [
+        "https://anbesabank.com/annual-report/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://anbesabank.com/wp-content/uploads/2025/09/2020-2021.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 76256053,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://anbesabank.com/wp-content/uploads/2025/09/Annual-Report-2021-22.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 84814080,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://anbesabank.com/wp-content/uploads/2025/09/Annual-Report-2022.pdf",
+              "verified": true,
+              "bytes": 84814080
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://anbesabank.com/wp-content/uploads/2025/09/annual-report-2022-2023.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 40829539,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://anbesabank.com/wp-content/uploads/2025/09/annual-report-2023.pdf",
+              "verified": true,
+              "bytes": 40829539
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://anbesabank.com/wp-content/uploads/2025/10/Lion-Bank-Annual-report-2024.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 82230725,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "inferred from the single year '2024' (Lion Bank era)"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://anbesabank.com/wp-content/uploads/2025/10/Anbesa-Bank-Annual-Report-202425-1.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 114108008,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://anbesabank.com/wp-content/uploads/2026/01/Main-Logo-scaled.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        2560,
+        655
+      ],
+      "brand_color": "#F0C868",
+      "notes": "Rebranded from Lion International Bank (lib.com.et) to Anbesa Bank. All reports were re-uploaded in 2025/09-10. Some links on the page are http://. No 2025/26 report found yet."
+    },
+    {
+      "id": "oromia",
+      "name": "Oromia Bank",
+      "homepage": "https://oromiabank.com/",
+      "report_pages": [
+        "https://oromiabank.com/wp-json/wp/v2/media?search=annual&mime_type=application/pdf"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://oromiabank.com/wp-content/uploads/2024/07/Annual-Report-2020-21.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 11234969,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://oromiabank.com/wp-content/uploads/2024/06/Annual-Report-2021-22.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 63152356,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://oromiabank.com/wp-content/uploads/2024/06/Annual-Report-2022-23.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 42656688,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://oromiabank.com/wp-content/uploads/2024/12/Annual-Report-2023-2024.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 60969387,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://oromiabank.com/wp-content/uploads/2025/12/OB-AnnualRep_2024-25.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 10689516,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://oromiabank.com/wp-content/uploads/2026/10/Oromia-Bank-Annual-Report-2025-26-FY.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 46686968,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://oromiabank.com/wp-content/uploads/2023/09/fullogoset-2color.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=P, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        1533,
+        418
+      ],
+      "brand_color": "#90C838",
+      "notes": "WordPress (Divi). The crawler found no HTML report page; every PDF here came from the WP REST media search, which is the most reliable source. Formerly Oromia International Bank."
+    },
+    {
+      "id": "zemen",
+      "name": "Zemen Bank",
+      "homepage": "https://zemenbank.com/",
+      "report_pages": [
+        "https://zemenbank.com/media-and-news/annual-report/",
+        "https://zemenbank.com/media-and-news/annual-report/2/",
+        "https://zemenbank.com/media-and-news/annual-report/3/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://zemenbank.com/wp-content/uploads/2024/12/2021-Zemen-Bank-Report-2020-Final-CIB_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 8784305,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "page label '2020-21'"
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://zemenbank.com/wp-content/uploads/2024/12/Annual-Report-2022_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 9537580,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "page label '2022' (= FY ending June 2022)",
+          "alt_urls": [
+            {
+              "url": "https://zemenbank.com/wp-content/uploads/2024/12/Annual-Report-2022.pdf",
+              "verified": true,
+              "bytes": 41739688
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://zemenbank.com/wp-content/uploads/2024/12/Zemen-Bank-Annual-Report-22-23_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 8541796,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "The alt URL is page item '2023', uploaded April 2026 next to the prospectus; it may be the audited financial statements rather than the narrative report",
+          "alt_urls": [
+            {
+              "url": "https://zemenbank.com/wp-content/uploads/2026/04/2023.pdf",
+              "verified": true,
+              "bytes": 5127411
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://zemenbank.com/wp-content/uploads/2025/12/Zemen-Bank-Annual-report-2024-2.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 35918232,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "inferred from single year '2024'",
+          "note": "The alt is page item '2024' (13 MB, April 2026 upload), which may be audited FS",
+          "alt_urls": [
+            {
+              "url": "https://zemenbank.com/wp-content/uploads/2026/04/2024.pdf",
+              "verified": true,
+              "bytes": 13160825
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://zemenbank.com/wp-content/uploads/2026/04/2025.pdf",
+          "kind": "other",
+          "verified": true,
+          "bytes": 16435572,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "page label '2025' (= FY ending June 2025)",
+          "note": "Uploaded April 2026 with the prospectus; it could be the annual report or the audited FS. Classify after download."
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://zemenbank.com/wp-content/uploads/2026/10/compress32.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 29653686,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "page label '2026'; dated Oct 2026; Illustrator-made (designed report)"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://zemenbank.com/wp-content/uploads/2026/10/financial-report-2026.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 28007031,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://zemenbank.com/wp-content/uploads/2024/10/ZB-Logo-01-1.svg",
+      "logo_format": "svg",
+      "logo_transparent": true,
+      "logo_transparency_check": "svg: vector paths, no full-canvas background rect",
+      "brand_color": null,
+      "notes": "WordPress. The annual-report page is paginated (/2/, /3/), and items are labelled only by a year, with 'Read More' links straight to PDFs. Recent file names are just '2023.pdf', '2024.pdf' and so on, so the year-to-kind mapping is uncertain. The header SVG logo is monochrome (black/off-white). brand_color left null: the SVG logo has only black and #F5F5F5 fills."
+    },
+    {
+      "id": "bunna",
+      "name": "Bunna Bank",
+      "homepage": "https://bunnabanksc.com/",
+      "report_pages": [
+        "https://bunnabanksc.com/annual-reports/",
+        "https://bunnabanksc.com/investor-relations/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://bunnabanksc.com/wp-content/uploads/2026/06/Bunna-Bank-Annual-Audit-Report-June-30-2023.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 59150774,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://bunnabanksc.com/wp-content/uploads/2026/06/Bunna-Bank-Annual-Audit-Report-June-30-2024.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 66292192,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://bunnabanksc.com/wp-content/uploads/2026/06/Bunna-Bank-Annual-Audit-Report-June-30-2025.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 87784321,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://bunnabanksc.com/wp-content/uploads/2026/09/Bunna-Bank-Audited-Annual-Financail-Report-June-30-2026.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 25658672,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://bunnabanksc.com/wp-content/uploads/2023/06/logo-1-167x58.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        167,
+        58
+      ],
+      "brand_color": "#501018",
+      "notes": "Only audited annual reports / financial statements are published, uploaded in 2026 for the ESX listing. No narrative annual reports, and nothing for 2021/22. The logo is a small 167x58 header PNG; try /wp-content/uploads/2023/06/logo-1.png for full size."
+    },
+    {
+      "id": "berhan",
+      "name": "Berhan Bank",
+      "homepage": "https://berhanbanksc.com/",
+      "report_pages": [
+        "https://berhanbanksc.com/annual-report/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://berhanbanksc.com/wp-content/uploads/2022/07/Annual_Report_2020_21_Berhan_Bank.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 2423583,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://berhanbanksc.com/wp-content/uploads/2023/12/Berhan-Annual-Report-2022_23.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 8803746,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "The page's text link (Ann.Rep-edited-2022_23.pdf) returns 404; this is the working thumbnail link"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://berhanbanksc.com/wp-content/uploads/2024/10/Berhan-Annual-Report-2023_24-for-Webs.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 2910625,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://berhanbanksc.com/wp-content/uploads/2025/10/Annual-report-2025-Eng-Final-with-cover-compressed-1.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 15852633,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://berhanbanksc.com/wp-content/uploads/2025/10/Annual-report-2025-Eng-with-cover_compressed-2_compressed1212.pdf",
+              "verified": true,
+              "bytes": 9544256
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://berhanbanksc.com/wp-content/uploads/2026/11/Annual-Report-30-June-2026_compressed-1.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 7661723,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://berhanbanksc.com/wp-content/uploads/2022/06/logo-berhan-bank.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 208, 192]",
+      "logo_size": [
+        144,
+        60
+      ],
+      "brand_color": "#0038A0",
+      "notes": "WordPress behind the Sucuri CloudProxy WAF; plain requests pass. No 2021/22 report is linked. The header logo PNG is small (144x60)."
+    },
+    {
+      "id": "abay",
+      "name": "Abay Bank",
+      "homepage": "https://www.abaybanksc.com/",
+      "report_pages": [
+        "https://www.abaybanksc.com/downloads/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://www.abaybanksc.com/wp-content/uploads/2025/05/Annual-Report-2021.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 6471995,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "inferred from single year '2021'"
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://www.abaybanksc.com/wp-content/uploads/2025/05/Abay-Bank-2021_2022-Annual-Report-FULL.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 14798101,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://www.abaybanksc.com/wp-content/uploads/2025/05/Annual_Report_English_2023.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 29794207,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "inferred from single year '2023'"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://www.abaybanksc.com/wp-content/uploads/2024/11/Abay-Bank-2023-24-AR.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 37895422,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://www.abaybanksc.com/wp-content/uploads/2025/11/English_AR_2025_outline.251125-compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 34544246,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "inferred from 'AR_2025', uploaded Nov 2025"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://www.abaybanksc.com/wp-content/uploads/2026/11/Abay_Bank_Annual_Report_2025-2026.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 17972433,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://esx.et/wp-content/uploads/2026/10/Abay-Bank-Annual-Report-2025-26.pdf",
+              "verified": true,
+              "bytes": 12858818
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://www.abaybanksc.com/wp-content/uploads/2026/09/AUDITED_ANNUAL_FINANCIAL_STATEMENT_FOR_THE_YEAR_ENDED_JUNE_30_2026.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 36585193,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://esx.et/wp-content/uploads/2026/10/Abay-Bank-Audited-Financial-Statement-June-30-2026.pdf",
+              "verified": true,
+              "bytes": 12783171
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2022/23-2024/25",
+          "url": "https://www.abaybanksc.com/wp-content/uploads/2026/05/Annex-1-Three-Years-Audited-Financial-Reports-2023-to-2025.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 48227315,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "Prospectus annex with three years of audited financials (FY ending June 2023, 2024 and 2025)"
+        }
+      ],
+      "logo": "https://www.abaybanksc.com/wp-content/uploads/2024/03/abayBank_logo1-01.svg",
+      "logo_format": "svg",
+      "logo_transparent": true,
+      "logo_transparency_check": "svg: vector paths, no full-canvas background rect",
+      "brand_color": "#4AA8AD",
+      "notes": "abaybank.com.et redirects to www.abaybanksc.com. WordPress. Reports are on /downloads/ with 'DOWNLOAD' buttons."
+    },
+    {
+      "id": "addis",
+      "name": "Addis International Bank",
+      "homepage": "https://addisbanksc.com/",
+      "report_pages": [],
+      "reports": [],
+      "logo": null,
+      "logo_format": null,
+      "logo_transparent": null,
+      "logo_transparency_check": null,
+      "brand_color": null,
+      "notes": "BLOCKED: addisbanksc.com sits behind Imperva/Incapsula. Every request, including WebFetch, gets a 212-byte Incapsula JS challenge (NOINDEX iframe), so nothing could be crawled. addisbankib.com.et is the internet-banking app (also Incapsula), not the corporate site. No report PDFs were found on ESX or through web search. A real browser is needed (e.g. Playwright, or carrion's solver). Press reports say the bank rebranded to 'Addis Bank'. Wikimedia Commons only has a JPG logo ('File:Addis international bank.jpg', no transparency)."
+    },
+    {
+      "id": "global",
+      "name": "Global Bank Ethiopia",
+      "homepage": "https://www.globalbankethiopia.com/",
+      "report_pages": [
+        "https://www.globalbankethiopia.com/annual-reports/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://www.globalbankethiopia.com/wp-content/uploads/2024/02/Annual-Report-2020-21_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 5407916,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://www.globalbankethiopia.com/wp-content/uploads/2024/02/Annual-Report-2021-22_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 7185631,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://www.globalbankethiopia.com/wp-content/uploads/2024/02/Annual-Report-2022-23_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 5793324,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://www.globalbankethiopia.com/wp-content/uploads/2025/01/Annual-Report-2023-24.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 5993655,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://www.globalbankethiopia.com/wp-content/uploads/2025/11/Annual-Report-2023-24.pdf",
+              "verified": true,
+              "bytes": 5993655
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://www.globalbankethiopia.com/wp-content/uploads/2026/01/Annual-Report-2024-25.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 5331633,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://www.globalbankethiopia.com/wp-content/uploads/2025/12/Annual-Report-2024-25.pdf",
+              "verified": true,
+              "bytes": 5331627
+            }
+          ]
+        }
+      ],
+      "logo": "https://www.globalbankethiopia.com/wp-content/uploads/2023/11/GlobalbankET-Primary-Logo.svg",
+      "logo_format": "svg",
+      "logo_transparent": true,
+      "logo_transparency_check": "svg: vector paths, no full-canvas background rect",
+      "brand_color": "#ECAB22",
+      "notes": "Formerly Debub Global Bank. WordPress. Each report has its own post (/YYYY/MM/DD/annual-report-YYYY-YY/) linked from /annual-reports/. Skip the files named *-Cover*.pdf (19 KB covers). No 2025/26 report found yet."
+    },
+    {
+      "id": "enat",
+      "name": "Enat Bank",
+      "homepage": "https://www.enatbanksc.com/",
+      "report_pages": [
+        "https://www.enatbanksc.com/reports"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://www.enatbanksc.com/reports/Annual-Report-2023_2024.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 7458317,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://enat.b-cdn.net/document/f5477df3-24df-4684-b148-ee1e08f5d005.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 50134298,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "Listed as 'Annual Report 2025/2026' under 'Annual Reports not approved by the General Assembly'; the Amharic title says 2024/2025"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://enat.b-cdn.net/document/68cb7c3b-994a-4cff-9714-f787ef492640.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 12419597,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "'Financial Statement June 2026', not yet approved by the General Assembly"
+        }
+      ],
+      "logo": "https://www.enatbanksc.com/_next/static/media/Enat%20bank%20Logo%202.9535c37d.webp",
+      "logo_format": "webp",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        1353,
+        1353
+      ],
+      "brand_color": "#004088",
+      "notes": "The site moved from WordPress to Next.js on Vercel. Old /wp-content/uploads/ links now return 403. The /reports page embeds its document list (fileUrl on enat.b-cdn.net) in the RSC payload. /api/reports/<uuid>/download links also work, and /api/reports itself returns 'Not Authorized'. Only the latest items per category are listed; 2021/22, 2022/23 and 2024/25 were not found."
+    },
+    {
+      "id": "tsehay",
+      "name": "Tsehay Bank",
+      "homepage": "https://tsehaybank.com.et/",
+      "report_pages": [
+        "https://tsehaybank.com.et/annual-report/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://tsehaybank.com.et/wp-content/uploads/2024/01/AUDIT-REPORT-30-JUNE-2022.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 4154098,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://tsehaybank.com.et/wp-content/uploads/2023/02/Audited-Financial-statment-as-of-June-30-2022_2.pdf",
+              "verified": true,
+              "bytes": 8707694
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://tsehaybank.com.et/wp-content/uploads/2024/01/Tsehay-Bank-Annual-Report-2022-23.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 6586899,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://tsehaybank.com.et/wp-content/uploads/2024/12/Tsehay-Bank-Annual-Report-2023-24.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 7186757,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://tsehaybank.com.et/wp-content/uploads/2025/12/Tsehay_Bank_2024_25-Annual_Report.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 21383344,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://tsehaybank.com.et/wp-content/uploads/2026/11/Annual-Report-2025_2026.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 4614933,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://tsehaybank.com.et/wp-content/uploads/2022/06/Tsehay-Bank-main-logo-_1_.webp",
+      "logo_format": "webp",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        350,
+        100
+      ],
+      "logo_requires_referer": "https://tsehaybank.com.et/",
+      "brand_color": "#F8C808",
+      "notes": "WordPress (LiteSpeed). Images are hotlink-protected: without a Referer: https://tsehaybank.com.et/ header they return 403. PDFs download fine without it."
+    },
+    {
+      "id": "amhara",
+      "name": "Amhara Bank",
+      "homepage": "https://www.amharabank.com.et/",
+      "report_pages": [
+        "https://www.amharabank.com.et/annual-reports/",
+        "https://www.amharabank.com.et/downloads/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://www.amharabank.com.et/storage/2023/08/Amhara-Bank-Annual-Report_English.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 9842659,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "inferred: uploaded Aug 2023, before the Dec 2023 upload of the 2022-23 report, so probably the first (pre-operation) FY 2021/22",
+          "alt_urls": [
+            {
+              "url": "https://www.amharabank.com.et/wp-content/uploads/2023/08/Amhara-Bank-Annual-Report_English.pdf",
+              "verified": true,
+              "bytes": 9842659
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://www.amharabank.com.et/storage/2023/08/Amhara-Bank-Annual-Report-Amharic.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 6969681,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "am",
+          "source": "bank_site",
+          "fy_basis": "inferred (see English version)"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://www.amharabank.com.et/storage/2023/12/AMHARA_BANK_ANNUAL_REPORT_2022-23.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 10157647,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://www.amharabank.com.et/storage/2024/Amhara_Bank_Annual_Report_2023_24.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 21908919,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://www.amharabank.com.et/storage/2025/Amhara_Bank_Annual_Report_2024_25.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 105842775,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "The site link carries a ?csrt=... cache-buster, which is not needed. 106 MB."
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://www.amharabank.com.et/wp-content/uploads/2026/11/Amhara_Bank_Annual_Report_2025_26.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 168288,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "Only about 168 KB; may be a stub, cover, or placeholder"
+        }
+      ],
+      "logo": "https://www.amharabank.com.et/storage/2023/03/ABa_Logo_With_Motto1-01-2.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        1281,
+        618
+      ],
+      "brand_color": "#0058A8",
+      "notes": "WordPress with uploads rewritten to /storage/ (the /wp-content/uploads/ paths also work). There is a second host, abaweb.amharabank.com.et."
+    },
+    {
+      "id": "siinqee",
+      "name": "Siinqee Bank",
+      "homepage": "https://siinqeebank.com/",
+      "report_pages": [
+        "https://siinqeebank.com/media/annual-reports/",
+        "https://siinqeebank.com/media/publications/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://drive.usercontent.google.com/download?id=1xykfLo9rdFd6YBv6Nxh5cczXevjDaETH&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 24832195,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "fy_basis": "inferred: file 'May-112023-Siinqee-bank-Annual-report.pdf' (dated 11 May 2023); probably the first annual report after conversion from Oromia Credit & Saving (FY 2021/22)",
+          "alt_urls": [
+            {
+              "url": "https://siinqeebank.com/wp-content/uploads/2024/01/May-112023-Siinqee-bank-Annual-report.pdf",
+              "verified": true,
+              "bytes": 24832195
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://drive.usercontent.google.com/download?id=1i5j5onC0HYjcL751CFrECcuyIz1fYj_s&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 27685601,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "note": "Google Drive 'Siinqee Bank Annual Report FY 2022 23.pdf'"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://drive.usercontent.google.com/download?id=1fQ4jPfy07MbsYWMZuS2Rw67sRMzPt4dD&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 34457736,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "fy_basis": "inferred: Drive file 'Siinqee Bank Anual Report 6-12-2024.pdf' (dated Dec 2024)"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://drive.usercontent.google.com/download?id=15s5SgxdyBccn1EiF4lzxiqnpN35uaGPO&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 64091812,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "note": "Google Drive 'ANNUAL REPORT FY 202425.pdf'"
+        }
+      ],
+      "logo": "https://siinqeebank.com/wp-content/uploads/2024/03/Green-Logo.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=P, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        1920,
+        609
+      ],
+      "brand_color": "#689048",
+      "notes": "WordPress. The annual-reports page links Google Drive files from cover-image thumbnails, with no visible titles; the Drive view page <title> gives each file name. A 2025/26 'Annual Newsletter' exists (/wp-content/uploads/2026/08/Annual-Newsletter.pdf), but no 2025/26 annual report yet."
+    },
+    {
+      "id": "gohbetoch",
+      "name": "Goh Betoch Bank",
+      "homepage": "https://www.gohbetbank.com/",
+      "report_pages": [
+        "https://www.gohbetbank.com/annual-report/",
+        "https://www.gohbetbank.com/gbb-publications/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://www.gohbetbank.com/wp-content/uploads/2023/11/Goh-Betoch-Bank-Annual-Report-2022-23-Draft.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 46605295,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "Marked 'Draft'"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://www.gohbetbank.com/wp-content/uploads/2024/11/Final-Draft-Annual-Report-2023-24.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 61215339,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "Marked 'Final Draft'"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://www.gohbetbank.com/wp-content/uploads/2025/11/Final-Draft-Annual-report-2024-25-Nov.-03-2025.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 20276845,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "Marked 'Final Draft', dated 3 Nov 2025"
+        }
+      ],
+      "logo": "https://www.gohbetbank.com/wp-content/uploads/2022/12/mobilelogo-1.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        210,
+        60
+      ],
+      "brand_color": "#303090",
+      "notes": "The real domain is gohbetbank.com; gohbetochbank.com is a parked GoDaddy lander. The bank opened in Oct 2021, so 2022/23 is the first full report. Reports are drafts released before the AGM. The logo found is only a small 210x60 mobile-header PNG."
+    },
+    {
+      "id": "ahadu",
+      "name": "Ahadu Bank",
+      "homepage": "https://ahadubank.com/",
+      "report_pages": [
+        "https://ahadubank.com/personal/annual-reports/",
+        "https://ahadubank.com/annual-reports/",
+        "https://ahadubank.com/documents/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://ahadubank.com/wp-content/uploads/2022/12/Annual-Financial-Report.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 14266045,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "inferred: 'Annual-Financial-Report.pdf' uploaded Dec 2022 (pre-operation FY ending June 2022)"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://ahadubank.com/wp-content/uploads/2023/12/Annual-Report.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 20078964,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "The page links z.ahadubank.com/..., a host that no longer resolves; the same path on ahadubank.com works"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://ahadubank.com/wp-content/uploads/2023/12/Amharic-V.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 17140272,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "am",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://ahadubank.com/wp-content/uploads/2024/11/Ahadu-Bank-Annual-Report-2023-2024-Final.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 14026442,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://ahadubank.com/wp-content/uploads/2025/11/Annual-Report-2024-and-2025.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 127043753,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "page label 'Annual Report 2024/25'",
+          "note": "127 MB"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://ahadubank.com/wp-content/uploads/2026/11/AGM-REPORT-2026_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 17811655,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "inferred: 'AGM-REPORT-2026', uploaded Nov 2026"
+        }
+      ],
+      "logo": "https://ahadubank.com/wp-content/uploads/2022/06/Ahadu-color-logo.svg",
+      "logo_format": "svg",
+      "logo_transparent": true,
+      "logo_transparency_check": "svg: vector paths, no full-canvas background rect",
+      "brand_color": "#A90533",
+      "notes": "WordPress. Some links point at the dead host z.ahadubank.com (no DNS); rewrite them to ahadubank.com. The page mislabels the z.ahadubank 2022/23 links as 'Annual Report 2025/26'."
+    },
+    {
+      "id": "hijra",
+      "name": "Hijra Bank",
+      "homepage": "https://hijra-bank.com/",
+      "report_pages": [
+        "https://hijra-bank.com/reports/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://hijra-bank.com/wp-content/uploads/2024/07/Annual-2023-Report-2023.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 61797055,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://drive.usercontent.google.com/download?id=1AfnRHv22xexSoDLlXkpZjHrnNWjlhQvQ&export=download&confirm=t",
+              "verified": true,
+              "bytes": 61797055
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://drive.usercontent.google.com/download?id=14xoJZsmRNERI-4WxY8huZYoPpXsQvi9D&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 31647516,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "note": "Google Drive 'HB ANNUAL REPORT 2024.pdf', listed as '2023/2024 Hijra Bank Annual Report'"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://drive.usercontent.google.com/download?id=1CioOZ2QiJE-Vn19TDFuf7tfNEwlhw4kd&export=download&confirm=t",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 22021776,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "google_drive",
+          "note": "Google Drive 'HB Report2425v2_merged (1).pdf', listed as '2024/2025 Hijra Bank Annual Report'"
+        }
+      ],
+      "logo": "https://hijra-bank.com/wp-content/uploads/2023/01/Logos-01.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        4500,
+        2029
+      ],
+      "brand_color": "#0070F8",
+      "notes": "Interest-free bank; opened in 2022. The reports page links Google Drive files. Logos-01.png (blue) and Logos-03.png (red) are 4500px RGBA variants; which one is the primary logo is unverified."
+    },
+    {
+      "id": "zamzam",
+      "name": "ZamZam Bank",
+      "homepage": "https://zamzambank.com/",
+      "report_pages": [
+        "https://zamzambank.com/annual-reports/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://zamzambank.com/wp-content/uploads/2024/09/annual-report-final-edition-.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 44473151,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "page label 'Annual Report June 30, 2022'"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://zamzambank.com/wp-content/uploads/2024/09/Zamzam-Annual-Report-2023-1.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 32040008,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "page label 'Annual Report June 30, 2023'"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://zamzambank.com/wp-content/uploads/2025/01/ZZB-Annual-Report-ENG.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 12089727,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "page label 'Annual Report June 30, 2024'",
+          "alt_urls": [
+            {
+              "url": "https://zamzambank.com/wp-content/uploads/2025/01/zzb_the_new_dawn_report2023-24_compressed_jan2025.pdf",
+              "verified": true,
+              "bytes": 11784747
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://zamzambank.com/wp-content/uploads/2025/01/ZZB-Annual-Report-AMH.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 11133845,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "am",
+          "source": "bank_site",
+          "alt_urls": [
+            {
+              "url": "https://zamzambank.com/wp-content/uploads/2024/12/zzb_the_new_dawn_report2023-24_amh.pdf",
+              "verified": true,
+              "bytes": 10720048
+            }
+          ]
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://zamzambank.com/wp-content/uploads/2025/12/annual_report_24_25_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 15798291,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://zamzambank.com/wp-content/uploads/2026/01/financial_report_2025.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 26999640,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://zamzambank.com/wp-content/uploads/2026/10/FINANCIAL-STATEMENTS-AND-AUDIT-REPORT-30-JUNE-2026.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 16367610,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://zamzambank.com/wp-content/uploads/2024/07/Untitled-design-2024-07-23T153756.815.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        1250,
+        269
+      ],
+      "brand_color": "#007878",
+      "notes": "Interest-free bank. WordPress. The chosen logo (an RGBA PNG with a generic file name) came from the header candidates; the other 'ZamZam-logo-wight.png' files are white-on-transparent versions."
+    },
+    {
+      "id": "gadaa",
+      "name": "Gadaa Bank",
+      "homepage": "https://gadaabank.com.et/",
+      "report_pages": [
+        "https://esx.et/?p=8607"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://esx.et/wp-content/uploads/2025/06/Gadaa-Bank-Annual-Report-Final-2022-23-_compressed.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 21691846,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://esx.et/wp-content/uploads/2025/06/Gadaa-Bank-2023-24-Annual-Report.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 101164810,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror",
+          "note": "101 MB"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://esx.et/wp-content/uploads/2025/10/Gadaa-Bank-Financial-Statment-2024-2025.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 4968663,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://esx.et/wp-content/uploads/2026/10/Gadaa-Bank-Annual-Report-2025-26.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 30325589,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://esx.et/wp-content/uploads/2026/10/Gadaa-Bank-Audited-Financial-Statement-June-30-2026.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 16060779,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror"
+        }
+      ],
+      "logo": "https://gadaabank.com.et/favicon.png",
+      "logo_format": "png",
+      "logo_transparent": false,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=False, corner alpha=[255, 255, 255, 255]",
+      "logo_size": [
+        50,
+        50
+      ],
+      "brand_color": "#D01820",
+      "notes": "BLOCKED (partly): gadaabank.com.et serves a Vite SPA shell plus an obfuscated inline JS cookie challenge (a hex-encoded script), so a plain HTTP client gets no content and the site's report pages were not reachable. Every report here is a mirror on the Ethiopian Securities Exchange (esx.et). The logo is only the favicon; a real browser would be needed for the header logo. The favicon.png chosen as the logo is opaque (no alpha)."
+    },
+    {
+      "id": "shabelle",
+      "name": "Shabelle Bank",
+      "homepage": "https://shabellebank.com/",
+      "report_pages": [
+        "https://shabellebank.com/about-us/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:7d8ae12a-8c4d-4ba3-bd28-c76c7162b068",
+          "kind": "other",
+          "verified": false,
+          "bytes": null,
+          "language": "en",
+          "source": "bank_site",
+          "note": "Adobe Acrobat cloud share link, not a direct PDF; needs a browser or Adobe API to download"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:1185333a-f832-489a-af65-f3b75ddd30a6",
+          "kind": "other",
+          "verified": false,
+          "bytes": null,
+          "language": "en",
+          "source": "bank_site",
+          "note": "Adobe Acrobat cloud share link, not a direct PDF"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:656b6098-8f8e-46a3-82b2-6c0f2bf472c0",
+          "kind": "other",
+          "verified": false,
+          "bytes": null,
+          "language": "en",
+          "source": "bank_site",
+          "note": "Adobe Acrobat cloud share link, not a direct PDF"
+        }
+      ],
+      "logo": "https://shabellebank.com/wp-content/uploads/2025/12/SHABELLE-BANK-WEBSITE-PROFILE-png-right-scaled.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        2560,
+        852
+      ],
+      "brand_color": "#1870B0",
+      "notes": "Interest-free bank, Jigjiga. WordPress, but the 'Annual Reports' section on /about-us/ links Adobe Acrobat cloud documents (acrobat.adobe.com/id/urn:aaid:sc:EU:...), not PDFs. An older direct PDF (/wp-content/uploads/2024/07/Annual-Report-Shabelee-Bank.pdf, FY 2022/23) now returns 404. The WP REST media search returns []. The chosen logo is a wide 2560px 'website profile' PNG and may include extra artwork."
+    },
+    {
+      "id": "tsedey",
+      "name": "Tsedey Bank",
+      "homepage": "https://www.tsedeybank.com.et/",
+      "report_pages": [
+        "https://www.tsedeybank.com.et/annual-reports",
+        "https://www.tsedeybank.com.et/downloads"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://www.tsedeybank.com.et/storage/file/1759318506_Tsedey-Bank-Annual-Report2021-2022.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 11795866,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://www.tsedeybank.com.et/storage/file/1759318966_Tsedey-Bank-Annual-Rep-2022-2023.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 14126737,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://www.tsedeybank.com.et/storage/file/1759319298_Tsedey-Bank-Annual-Report-2023-2024.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 7308248,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://www.tsedeybank.com.et/storage/file/1767100758_Audited%20Report%202024-2025.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 43319766,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://www.tsedeybank.com.et/assets/img/header/tsedeylogo.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        6525,
+        2224
+      ],
+      "brand_color": "#08B0B0",
+      "notes": "Formerly Amhara Credit & Saving Institution (ACSI). The site is Laravel on IIS; the bare domain tsedeybank.com.et does not connect, so use www. File URLs carry unix-timestamp prefixes. The old domain tsedeybank-sc.com hosted earlier reports."
+    },
+    {
+      "id": "sidama",
+      "name": "Sidama Bank",
+      "homepage": "https://www.sidamabanksc.com/",
+      "report_pages": [
+        "https://sidamabanksc.com/annual-reports/"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://esx.et/wp-content/uploads/2026/10/Sidama-Annual_report_2022-23.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 24527169,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://esx.et/wp-content/uploads/2026/10/Sidama-Annual-Report-2023-2024.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 23056013,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://esx.et/wp-content/uploads/2026/10/Sidama-Annual-Report-2024-2025.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 21608538,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror"
+        },
+        {
+          "fiscal_year": "2025/26",
+          "url": "https://esx.et/wp-content/uploads/2026/10/Sidama-Bank-Audited-Financial-Statement-June-30-2026.pdf",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 30675508,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "esx_mirror"
+        }
+      ],
+      "logo": "https://sidamabanksc.com/wp-content/uploads/2022/09/landing_logo-copy.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        969,
+        308
+      ],
+      "brand_color": "#209028",
+      "notes": "The real domain is sidamabanksc.com; sidamabank.com is a parked lander. Formerly Sidama Microfinance; operating as a bank since July 2023. The site's /annual-reports/ page is empty, so all reports here are ESX mirrors. The site has older PDFs from the microfinance era (/wp-content/uploads/2023/05/Annual_report.pdf and Annual-report.pdf) with no year label."
+    },
+    {
+      "id": "rammis",
+      "name": "Rammis Bank",
+      "homepage": "https://rammisbank.et/",
+      "report_pages": [
+        "https://rammisbank.et/news/annual-reports"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://rammisbank.et/uploads/annual-reports/Annual_Report_2023.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 13453644,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "AMBIGUOUS: titled 'Annual Report 2023'. The bank was founded in Oct 2022, so this is either FY 2022/23 or the 2023/24 report a Jan 2025 post mentioned. Check the cover after download."
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://rammisbank.et/uploads/annual-reports/Annual_Report_2024-2025.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 8591493,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site"
+        }
+      ],
+      "logo": "https://rammisbank.et/logo.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=P, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        1647,
+        495
+      ],
+      "brand_color": "#184080",
+      "notes": "The real domain is rammisbank.et; rammisbank.com is a parked lander. Interest-free bank. A Next.js site; the list comes from the JSON at https://rammisbank.et/api/annual-reports (which redirects from the trailing-slash form), and its 'file' values point at https://127.0.0.1:8000/uploads/... Replace that host with https://rammisbank.et."
+    },
+    {
+      "id": "omo",
+      "name": "Omo Bank",
+      "homepage": "https://www.omobanksc.com/",
+      "report_pages": [
+        "https://omobanksc.com/annual-reports/"
+      ],
+      "reports": [],
+      "logo": "https://omobanksc.com/wp-content/uploads/2024/05/omo-bank-logo.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=P, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        340,
+        327
+      ],
+      "brand_color": "#00A8E8",
+      "notes": "The real domain is omobanksc.com (per the NBE directory); omobank.com is a parked lander and omobank.com.et does not resolve. WordPress. The /annual-reports/ page exists but links only placeholder PDFs ('loading.pdf', USSD test docs), and the WP media library has no annual reports. No reports were found on ESX or through search. Formerly Omo Microfinance; a bank since July 2022."
+    },
+    {
+      "id": "siket",
+      "name": "Siket Bank",
+      "homepage": "https://siketbank.com/",
+      "report_pages": [
+        "https://siketbank.com/annual-report"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://admin.siketbank.com/files/25-12-12-11-22-2024&25%20Annual%20Report.pdf",
+          "kind": "annual_report",
+          "verified": true,
+          "bytes": 21918067,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "The file name contains '&' and spaces; keep the URL encoding exactly as given"
+        }
+      ],
+      "logo": "https://siketbank.com/assets/public/images/siketbank-logo.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=RGBA, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        5338,
+        3758
+      ],
+      "brand_color": "#A8C838",
+      "notes": "Formerly Addis Credit & Saving Institution (ADCSI); a bank since 2023. Not in the original list, but it is a licensed commercial bank (per the NBE directory). Only the 2024/25 report is linked; files are served from admin.siketbank.com/files/."
+    },
+    {
+      "id": "dbe",
+      "name": "Development Bank of Ethiopia",
+      "homepage": "https://dbe.com.et/",
+      "report_pages": [
+        "https://dbe.com.et/?wpdmcategory=audit-reports",
+        "https://dbe.com.et/?wpdmcategory=publications"
+      ],
+      "reports": [
+        {
+          "fiscal_year": "2020/21",
+          "url": "https://dbe.com.et/?wpdmdl=8056",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 19698801,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "'Audit Report - 2021' (FY ending 30 June 2021)"
+        },
+        {
+          "fiscal_year": "2021/22",
+          "url": "https://dbe.com.et/?wpdmdl=8055",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 17863329,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "'Audit Report - 2022'"
+        },
+        {
+          "fiscal_year": "2022/23",
+          "url": "https://dbe.com.et/?wpdmdl=7967",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 20501398,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "'Audit Report - 2023'"
+        },
+        {
+          "fiscal_year": "2023/24",
+          "url": "https://dbe.com.et/?wpdmdl=8424",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 19292869,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "fy_basis": "'Audit Report - 2024'"
+        },
+        {
+          "fiscal_year": "2024/25",
+          "url": "https://dbe.com.et/?wpdmdl=10272",
+          "kind": "audited_financial_statements",
+          "verified": true,
+          "bytes": 16916880,
+          "http_status": 206,
+          "range_supported": true,
+          "language": "en",
+          "source": "bank_site",
+          "note": "'Consolidated and separate financial statement for the year ended 30 June 2025'"
+        }
+      ],
+      "logo": "https://dbe.com.et/wp-content/uploads/2024/08/logo2-3.png",
+      "logo_format": "png",
+      "logo_transparent": true,
+      "logo_transparency_check": "PIL mode=P, min alpha<255=True, corner alpha=[0, 0, 0, 0]",
+      "logo_size": [
+        409,
+        82
+      ],
+      "brand_color": "#C89830",
+      "notes": "State development bank, not a commercial bank. WordPress Download Manager: each document page is ?wpdmpro=<slug>, and the direct PDF is ?wpdmdl=<id>, which returns application/pdf and supports Range. Only audited financial statements are published; no narrative annual reports. The audit-reports category also has project-level audit reports (WEDP, SME, ADELE) that are not included here."
+    }
+  ]
+}

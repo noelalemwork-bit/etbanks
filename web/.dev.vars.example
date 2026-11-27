@@ -1,0 +1,11 @@
+# Copy to .dev.vars (local) / set with `wrangler secret put` (deployed). At least one provider key.
+GROQ_API_KEY=
+NVIDIA_API_KEY=
+MISTRAL_API_KEY=
+GEMINI_API_KEY=
+OPENROUTER_API_KEY=
+CEREBRAS_API_KEY=
+
+# Report PDFs on Cloudinary: the /reports/<file> route signs its downloads with these.
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=

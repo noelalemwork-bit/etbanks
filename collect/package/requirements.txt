@@ -1,0 +1,3 @@
+requests>=2.31
+# shrinks PDFs above Cloudinary's per-file limit (10 MB on the free plan); optional
+pymupdf>=1.24
